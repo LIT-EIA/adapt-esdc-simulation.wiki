@@ -1,5 +1,3 @@
-# Working with the Systems Simulation Component in Adapt
-
 ## The Systems Simulation Component in Adapt
 
 This document contains background information and instructions for design teams and other Adapt users on how to program the systems simulation component.
